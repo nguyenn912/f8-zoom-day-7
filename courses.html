@@ -7,54 +7,157 @@
 
         <!-- Icon -->
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-        <link
+        <!-- <link
             rel="stylesheet"
             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
             integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        /> -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+            integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
             crossorigin="anonymous"
             referrerpolicy="no-referrer"
         />
 
         <link rel="stylesheet" href="./css/reset.css" />
         <link rel="stylesheet" href="./css/style.css" />
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+            rel="stylesheet"
+        />
     </head>
     <body>
-        <div class="wrapper-courses">
+        <div class="wrapper">
             <!-- Start header wrapper -->
-            <div class="header-wrapper">
-                <div class="inner">
-                    <div class="container header-container">
-                        <!-- Start Header -->
+            <header class="header-container">
+                <div class="course-banner">
+                    <div class="inner">
                         <div class="header">
-                            <!-- Logo -->
-                            <a href="/">
-                                <img
-                                    src="./img/img-logo.webp"
-                                    alt="Scholar logo"
-                                    class="logo"
-                                />
-                            </a>
-
-                            <!-- Start Navigation -->
-                            <ul class="nav">
-                                <li>
-                                    <a href="#!">HOME</a>
+                            <div class="logo">
+                                <a href="#" class="logo-link">
+                                    <img
+                                        src="./img/img-logo.webp"
+                                        alt="Scholars Logo"
+                                        class="logo-img"
+                                    />
+                                </a>
+                            </div>
+                            <ul class="navbar">
+                                <li class="link">
+                                    <a href="">home</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">home version one</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">home version two</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href=""
+                                                >home video background
+                                            </a>
+                                        </li>
+                                    </ul>
                                 </li>
-                                <li>
-                                    <a href="#!">COURSES</a>
+                                <li class="link">
+                                    <a href="">courses</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">courses 2 column</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">courses 3 column</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">courses details</a>
+                                        </li>
+                                    </ul>
                                 </li>
-                                <li>
-                                    <a href="#!">EVENT</a>
+                                <li class="link">
+                                    <a href="">events</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">event list</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">event grid</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">event single</a>
+                                        </li>
+                                    </ul>
                                 </li>
-                                <li><a href="#!">PAGES</a></li>
-                                <li><a href="#!">PORTFOLIO</a></li>
-                                <li><a href="#!">BLOG</a></li>
-                                <li><a href="#!">SHOP</a></li>
-                                <li><a href="#!">CONTACT</a></li>
+                                <li class="link">
+                                    <a href="">pages</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">our teachers</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">teacher profile</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">about us</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">error page</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">faq page</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">login</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">sign up</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="link">
+                                    <a href="">portfolio</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">portfolio 2 column</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">portfolio 3 column</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">portfolio 4 column</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="link">
+                                    <a href="">blog</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">blog</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">blog details</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="link">
+                                    <a href="">shop</a>
+                                    <ul class="sub-menu">
+                                        <li class="sub-link">
+                                            <a href="">shop page</a>
+                                        </li>
+                                        <li class="sub-link">
+                                            <a href="">shop details</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="link"><a href="">contact</a></li>
                             </ul>
-                            <!-- End Navigation -->
-
-                            <!-- User action -->
                             <div class="action-wrapper">
                                 <button class="action-btn">
                                     <i class="fa-solid fa-magnifying-glass"></i>
@@ -64,18 +167,25 @@
                                 </button>
                             </div>
                         </div>
-                        <!-- End Header -->
-                        <!--  -->
-                        <div class="header-content">
-                            <h1 class="heading">COURSES</h1>
-                            <ul class="breadcrumb">
-                                <li><a href="/">Home</a></li>
-                                <li>Courses</li>
-                            </ul>
+                        <div class="banner-content">
+                            <h1 class="banner-title">courses</h1>
+                            <nav aria-label="breadcrumb">
+                                <ul class="breadcrumb">
+                                    <li class="breadcrumb-item">
+                                        <a href="#">home</a>
+                                    </li>
+                                    <li
+                                        class="breadcrumb-item active"
+                                        aria-current="page"
+                                    >
+                                        courses
+                                    </li>
+                                </ul>
+                            </nav>
                         </div>
                     </div>
                 </div>
-            </div>
+            </header>
             <!-- End header wrapper -->
 
             <!-- Start main -->
@@ -93,7 +203,7 @@
                                 <input
                                     type="text"
                                     class="search-input"
-                                    placeholder="Search..."
+                                    placeholder="Search Course..."
                                     spellcheck="false"
                                 />
                                 <button class="search-btn">
@@ -120,16 +230,23 @@
                             <h2 class="menu-title">Software</h2>
                             <ul class="menu">
                                 <li><a href="#!">Photoshop</a></li>
-                                <li><a href="#!">Web development</a></li>
+                                <li><a href="#!">Illustrator</a></li>
                                 <li><a href="#!">HTML</a></li>
                                 <li><a href="#!">CSS</a></li>
                                 <li><a href="#!">Javascript</a></li>
-                                <li><a href="#!">Digital Marketing</a></li>
-                                <li><a href="#!">Android Basics</a></li>
-                                <li><a href="#!">Machine Learning</a></li>
+                                <li><a href="#!">DJango</a></li>
+                                <li><a href="#!">Apple</a></li>
+                                <li><a href="#!">Microsoft</a></li>
                                 <li>
-                                    <a href="#!">Artificial Intelligence</a>
+                                    <a href="#!">Ubuntu</a>
                                 </li>
+                            </ul>
+                            <h2 class="menu-title">Level</h2>
+                            <ul class="menu">
+                                <li><a href="#!">Beginner</a></li>
+                                <li><a href="#!">Intermediate</a></li>
+                                <li><a href="#!">Advanced</a></li>
+                                <li><a href="#!">Expert</a></li>
                             </ul>
                             <!-- End menu -->
                         </div>
@@ -151,9 +268,9 @@
                                 <li class="">
                                     <a href="#!">Best-selling</a>
                                 </li>
-                                <ul class="">
+                                <li class="">
                                     <a href="#!">Most Rated</a>
-                                </ul>
+                                </li>
                             </ul>
                             <!-- End topics -->
 
@@ -162,13 +279,14 @@
                             <div class="courses-list">
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/7.jpg"
-                                            alt="thumb"
-                                            class="thumb"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-1.webp"
+                                            alt="course 7"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
+
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -182,15 +300,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t1.jpg"
+                                                    src="./img/img-avatar-column-1.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Chris</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>575</span>
                                             </div>
@@ -202,13 +320,18 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/8.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-2.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                        <div class="icon-wrapper">
+                                            <i
+                                                class="fa-solid fa-bolt-lightning"
+                                            ></i>
+                                        </div>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -222,15 +345,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t2.jpg"
+                                                    src="./img/img-avatar-column-2.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Kate</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>620</span>
                                             </div>
@@ -241,13 +364,13 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/9.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-3.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -261,15 +384,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t3.jpg"
+                                                    src="./img/img-avatar-column-3.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Sarah</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>1575</span>
                                             </div>
@@ -281,13 +404,13 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/7.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-1.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -301,15 +424,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t1.jpg"
+                                                    src="./img/img-avatar-column-1.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Chris</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>575</span>
                                             </div>
@@ -321,13 +444,18 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/8.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-2.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                        <div class="icon-wrapper">
+                                            <i
+                                                class="fa-solid fa-bolt-lightning"
+                                            ></i>
+                                        </div>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -341,15 +469,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t2.jpg"
+                                                    src="./img/img-avatar-column-2.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Kate</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>620</span>
                                             </div>
@@ -360,13 +488,13 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/9.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-3.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -380,15 +508,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t3.jpg"
+                                                    src="./img/img-avatar-column-3.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Sarah</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>1575</span>
                                             </div>
@@ -400,13 +528,13 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/7.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-1.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -420,15 +548,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t1.jpg"
+                                                    src="./img/img-avatar-column-1.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Chris</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>575</span>
                                             </div>
@@ -440,13 +568,18 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/8.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-2.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                        <div class="icon-wrapper">
+                                            <i
+                                                class="fa-solid fa-bolt-lightning"
+                                            ></i>
+                                        </div>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -460,15 +593,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t2.jpg"
+                                                    src="./img/img-avatar-column-2.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Kate</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>620</span>
                                             </div>
@@ -479,13 +612,13 @@
 
                                 <!-- Start Course Item -->
                                 <div class="course-item">
-                                    <a href="thumb-wrapper"
-                                        ><img
-                                            src="https://themazine.com/html/scholars-lms/images/course/9.jpg"
+                                    <div class="thumb-wrapper">
+                                        <img
+                                            src="./img/img-course-column-1.webp"
                                             alt="thumb"
-                                            class="thumb"
+                                            class="thumbnail"
                                         />
-                                    </a>
+                                    </div>
                                     <div class="info">
                                         <h3>
                                             <a href="#!" class="title">
@@ -499,15 +632,15 @@
                                             course will build your foundation.
                                         </p>
                                         <div class="bottom">
-                                            <div class="">
+                                            <div class="teacherDesc">
                                                 <img
-                                                    src="https://themazine.com/html/scholars-lms/images/course/t3.jpg"
+                                                    src="./img/img-avatar-column-3.webp"
                                                     alt="avatar"
                                                     class="avatar"
                                                 />
                                                 <span>Sarah</span>
                                             </div>
-                                            <div class="">
+                                            <div class="avatarSticker">
                                                 <i class="fa-solid fa-user"></i>
                                                 <span>1575</span>
                                             </div>
@@ -532,44 +665,51 @@
             </div>
             <!-- End main -->
             <!-- Start Footer -->
-            <div class="footer">
+            <footer class="footer">
                 <div class="container">
                     <div class="footer-wrapper">
-                        <div class="footer-logo">
-                            <a href="/">
+                        <!-- Logo & brand description -->
+                        <div class="footer-brand">
+                            <!-- Logo -->
+                            <a href="#!" class="footer-logo">
                                 <img
                                     src="./img/img-logo.webp"
                                     alt="Scholar logo"
-                                    class="logo"
                                 />
                             </a>
-                            <p>
+                            <!-- Description -->
+                            <p class="footer-desc">
                                 Scholars provides universal access to the
                                 world’s best education, partnering with top
                                 universities and organizations to offer courses
                                 online.
                             </p>
-                            <p>© 2017 Scholrs Inc. All rights reserved.</p>
-                            <div class="download-links">
-                                <a href="#!">
-                                    <img
-                                        src="https://themazine.com/html/scholars-lms/images/logo/android.png"
-                                        alt="App Store"
-                                        class="link"
-                                    />
-                                </a>
-                                <a href="#!">
-                                    <img
-                                        src="https://themazine.com/html/scholars-lms/images/logo/apple.png"
-                                        alt="Google Play"
-                                        class="link"
-                                    />
-                                </a>
-                            </div>
+                            <p class="footer-copyright">
+                                © 2017 Scholrs Inc. All rights reserved.
+                            </p>
+                            <ul class="footer-apps">
+                                <li>
+                                    <a href="#!" class="app-btn">
+                                        <img
+                                            src="./img/img-appstore.webp"
+                                            alt="Available on the App Store"
+                                        />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#!" class="app-btn">
+                                        <img
+                                            src="./img/img-googleplay.webp"
+                                            alt="Get it on Google Play"
+                                        />
+                                    </a>
+                                </li>
+                            </ul>
                         </div>
-                        <div class="nav-footer">
-                            <div class="nav-list-footer">
-                                <h3>Scholars</h3>
+                        <div class="footer-nav">
+                            <!-- Scholar -->
+                            <div class="nav-col">
+                                <h3 class="nav-title">Scholars</h3>
                                 <ul class="nav-list">
                                     <li><a href="#!">About Us</a></li>
                                     <li><a href="#!">Leadership</a></li>
@@ -578,8 +718,10 @@
                                     <li><a href="#!">Contact</a></li>
                                 </ul>
                             </div>
-                            <div class="nav-list-footer">
-                                <h3>Product</h3>
+
+                            <!-- Product -->
+                            <div class="nav-col">
+                                <h3 class="nav-title">Product</h3>
                                 <ul class="nav-list">
                                     <li><a href="#!">Education Light</a></li>
                                     <li><a href="#!">Education Starter</a></li>
@@ -588,8 +730,10 @@
                                     <li><a href="#!">Business Plus</a></li>
                                 </ul>
                             </div>
-                            <div class="nav-list-footer">
-                                <h3>Support</h3>
+
+                            <!-- Support -->
+                            <div class="nav-col">
+                                <h3 class="nav-title">Support</h3>
                                 <ul class="nav-list">
                                     <li><a href="#!">Support</a></li>
                                     <li><a href="#!">Toll Free Number</a></li>
@@ -601,25 +745,28 @@
                                 </ul>
                             </div>
                         </div>
-                        <div class="form-footer">
-                            <h3>Subscribe Us</h3>
-                            <p>
+                        <div class="subscribe">
+                            <h3 class="subscribe-title">Subscribe Us</h3>
+                            <p class="subscribe-desc">
                                 Subscribe us to get all the latest news from us
                             </p>
-                            <form action="" class="subscribe-form">
-                                <input
-                                    type="email"
-                                    name=""
-                                    id=""
-                                    placeholder="Your Email"
-                                    class="subscribe-search"
-                                />
-                                <button class="subscribe-btn">SEND</button>
+                            <form action="#" class="subscribe-form">
+                                <div class="form-group">
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        placeholder="Your Email"
+                                        required
+                                    />
+                                </div>
+                                <button type="submit" class="btn-send">
+                                    send
+                                </button>
                             </form>
                         </div>
                     </div>
                 </div>
-            </div>
+            </footer>
             <!-- End Footer -->
         </div>
     </body>
